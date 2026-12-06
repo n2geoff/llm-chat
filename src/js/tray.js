@@ -26,7 +26,7 @@ function onTrayMenuItemClicked(event) {
             Neutralino.os.showMessageBox(
                 "About",
                 [
-                    "Ollama Chat\n",
+                    "Mite LLM Chat\n",
                     "By Geoff Doty \n\n",
                     "Version: 0.0.0"
                 ].join(" "));

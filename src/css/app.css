@@ -1,0 +1,56 @@
+@import url(./mite.css);
+
+/* chat response content */
+.content {background: #EFEFEF; padding: 1rem}
+
+summary {color: #999;}
+
+/* Generated */
+
+nav {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+nav a[aria-current="page"] {
+    font-weight: 600;
+}
+
+.messages {
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.message {
+    border-top: 1px solid #ccc;
+    padding: 0.5rem 0;
+}
+
+.message > header {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.message .content {
+    white-space: pre-wrap;
+}
+
+.chat-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.chat-header button {
+    width: auto;
+}
+
+.error {
+    color: #b00020;
+}
